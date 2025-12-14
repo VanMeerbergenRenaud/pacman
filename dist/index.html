@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>MMI - Pacman</title>
+
+        <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-CBse1wKC.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32-4Ld0KaEh.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16--IW3uKDy.png">
+        <link rel="mask-icon" href="/assets/safari-pinned-tab-DufIIu56.svg" color="#5bbad5">
+        <link rel="manifest" href="/assets/site-B9Ae890R.webmanifest">
+        <meta name="theme-color" content="#ffffff">
+        <meta name="msapplication-TileColor" content="#2b5797">
+      <script type="module" crossorigin src="/assets/index-DmUCePBP.js"></script>
+      <link rel="stylesheet" crossorigin href="/assets/index-fSxMMqus.css">
+    </head>
+    <body>
+        <section id="start-screen" class="start-screen">
+            <h1 class="sr-only">Jeu Pacman</h1>
+            <img id="logo" class="start-screen__img" src="/assets/pacman_logo-CGjwDI5L.png" alt="logo du jeu pacman" >
+            <button id="game-start" class="game-start">
+                JOUER
+            </button>
+        </section>
+
+        <div id="canvas-container" class="canvas-container hidden">
+            <div class="result">
+                <div class="result__text">
+                    <p>Score&nbsp;:&nbsp;<span id="score-value">0</span></p>
+                    <p>Vies&nbsp;:&nbsp;<span id="lives-value">3</span></p>
+                </div>
+                <div class="result__actions">
+                    <button id="game-pause" class="game-pause">PAUSE</button>
+                </div>
+            </div>
+            <canvas id="background" width="560" height="620">
+                Texte alternatif à destination des navigateurs qui ne supportent pas canvas.
+            </canvas>
+            <canvas id="game" width="560" height="620">
+                Texte alternatif à destination des navigateurs qui ne supportent pas canvas.
+            </canvas>
+        </div>
+
+        <div id="popup" class="popup hidden">
+            <div class="popup__container">
+                <p id="popup-message" class="popup__container__message">
+                    Message de pop up
+                </p>
+                <button id="game-continue" class="game-continue hidden">Continuer</button>
+                <button id="game-restart" class="game-restart hidden">Rejouer</button>
+                <button id="game-next" class="game-next hidden">Suivant</button>
+            </div>
+        </div>
+
+    </body>
+</html>

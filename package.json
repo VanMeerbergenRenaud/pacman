@@ -1,12 +1,14 @@
 {
-  "name": "projet-mmi-2024-pacman",
-  "version": "1.0.0",
+  "name": "pacman",
+  "type": "module",
   "description": "> A JS exercise use at HEPL for MMI.",
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
   "devDependencies": {
     "sass": "^1.70.0",
-    "vite": "^5.1.1"
+    "typescript": "^5.3.3",
+    "vite": "^7.2.7"
   }
 }
